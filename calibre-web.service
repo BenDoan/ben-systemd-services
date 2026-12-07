@@ -2,7 +2,6 @@
 Description=Calibre-Web ebook server
 
 [Service]
-# Set this to the absolute path printed by command -v cps.
 ExecStart=%h/.local/bin/cps
 Restart=on-failure
 RestartSec=5s
